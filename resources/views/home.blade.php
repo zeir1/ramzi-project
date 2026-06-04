@@ -64,88 +64,36 @@ body{
 
     </div>
 
-    <!-- زر القائمة -->
-    <button id="menu-btn"
-            class="text-3xl text-blue-900 hover:text-blue-700 transition">
-
-        ☰
-
-    </button>
-
-</div>
 
 </header>
 
 <!-- ================= SIDEBAR ================= -->
 
-<div id="sidebar"
-class="fixed top-0 right-0 w-72 h-full bg-blue-950 text-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300">
-
-<div class="p-6">
-
-    <div class="flex justify-between items-center mb-10">
-
-        <h2 class="text-2xl font-bold">
-            القائمة
-        </h2>
-
-        <button id="close-btn"
-                class="text-3xl hover:text-red-400 transition">
-
-            ✕
-
-        </button>
 
     </div>
+<nav class="hidden md:flex items-center gap-8 text-lg font-bold">
 
-    <ul class="space-y-5 text-lg">
+        <a href="/"
+           class="text-blue-900 hover:text-blue-600 transition">
+            الرئيسية
+        </a>
 
-        <li>
+        <a href="/services"
+           class="text-blue-900 hover:text-blue-600 transition">
+            خدماتنا
+        </a>
 
-            <a href="/"
-            class="flex items-center gap-3 border-b border-blue-800 pb-3 hover:pr-2 transition-all">
+        <a href="/devices"
+           class="text-blue-900 hover:text-blue-600 transition">
+            استعلام
+        </a>
 
-                🏠 الرئيسية
+        <a href="/location"
+           class="text-blue-600">
+            موقعنا
+        </a>
 
-            </a>
-
-        </li>
-
-        <li>
-
-            <a href="/services"
-            class="flex items-center gap-3 border-b border-blue-800 pb-3 hover:pr-2 transition-all">
-
-                ⚙️ خدماتنا
-
-            </a>
-
-        </li>
-
-        <li>
-
-            <a href="/devices"
-            class="flex items-center gap-3 border-b border-blue-800 pb-3 hover:pr-2 transition-all">
-
-                🔍 استعلام عن جهاز
-
-            </a>
-
-        </li>
-
-        <li>
-
-            <a href="/location"
-            class="flex items-center gap-3 border-b border-blue-800 pb-3 hover:pr-2 transition-all">
-
-                📍 موقعنا
-
-            </a>
-
-        </li>
-
-    </ul>
-
+    </nav>
 </div>
 
 </div>

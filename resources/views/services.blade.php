@@ -390,10 +390,10 @@ body{
 
     <div class="flex gap-5 text-3xl">
 
-        <a href="#" class="hover:scale-110 transition">📘</a>
-        <a href="#" class="hover:scale-110 transition">📷</a>
-        <a href="#" class="hover:scale-110 transition">▶️</a>
-        <a href="#" class="hover:scale-110 transition">📞</a>
+        <a href="#" class="hover:scale-110 transition"><img src ="">📘</a>
+        <a href="#" class="hover:scale-110 transition"><img src ="">📷</a>
+        <a href="#" class="hover:scale-110 transition"><img src = "">▶️</a>
+        <a href="#" class="hover:scale-110 transition"><img src ="">📞</a>
 
     </div>
 
