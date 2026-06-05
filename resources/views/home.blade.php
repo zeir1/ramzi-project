@@ -42,17 +42,23 @@ body{
 
 <header class="bg-white shadow-md sticky top-0 z-50">
 
+
+<!-- ================= SIDEBAR ================= -->
+
+
+<!-- HEADER -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+
 <div class="container mx-auto flex justify-between items-center px-6 py-4">
 
-    <!-- الشعار -->
     <div class="flex items-center gap-3">
 
         <img src="/images/logo.jpg"
-             class="w-14 h-14 rounded-full object-cover border-2 border-blue-100">
+             class="w-14 h-14 rounded-full object-cover">
 
         <div>
 
-            <h1 class="font-black text-2xl text-blue-900">
+            <h1 class="font-bold text-2xl text-blue-900">
                 عالم الصيانة
             </h1>
 
@@ -64,36 +70,104 @@ body{
 
     </div>
 
-
-</header>
-
-<!-- ================= SIDEBAR ================= -->
-
-
-    </div>
-<nav class="hidden md:flex items-center gap-8 text-lg font-bold">
+    <!-- قائمة الكمبيوتر -->
+    <nav class="hidden md:flex gap-8 font-bold text-lg">
 
         <a href="/"
-           class="text-blue-900 hover:text-blue-600 transition">
+           class="text-blue-900 hover:text-blue-600">
             الرئيسية
         </a>
 
         <a href="/services"
-           class="text-blue-900 hover:text-blue-600 transition">
+           class="text-blue-900 hover:text-blue-600">
             خدماتنا
         </a>
 
         <a href="/devices"
-           class="text-blue-900 hover:text-blue-600 transition">
+           class="text-blue-600 border-b-2 border-blue-600 pb-1">
             استعلام
         </a>
 
         <a href="/location"
-           class="text-blue-600">
+           class="text-blue-900 hover:text-blue-600">
             موقعنا
         </a>
 
     </nav>
+
+    <!-- زر القائمة للجوال -->
+    <button id="menu-btn"
+            class="md:hidden text-3xl text-blue-900">
+        ☰
+    </button>
+
+</div>
+
+</header>
+
+<!-- القائمة الجانبية -->
+
+<div id="sidebar"
+class="fixed top-0 right-0 w-72 h-full bg-blue-950 text-white z-50
+transform translate-x-full transition-transform duration-300 shadow-2xl">
+
+<div class="p-6">
+
+<button id="close-btn"
+class="text-3xl mb-8">
+
+✕
+
+</button>
+
+<ul class="space-y-5 text-lg">
+
+<li>
+
+<a href="/"
+class="block border-b border-blue-800 pb-3">
+
+🏠 الرئيسية
+
+</a>
+
+</li>
+
+<li>
+
+<a href="/services"
+class="block border-b border-blue-800 pb-3">
+
+⚙️ خدماتنا
+
+</a>
+
+</li>
+
+<li>
+
+<a href="/devices"
+class="block border-b border-blue-800 pb-3 text-blue-300">
+
+🔍 استعلام عن جهاز
+
+</a>
+
+</li>
+
+<li>
+
+<a href="/location"
+class="block border-b border-blue-800 pb-3">
+
+📍 موقعنا
+
+</a>
+
+</li>
+
+</ul>
+
 </div>
 
 </div>
